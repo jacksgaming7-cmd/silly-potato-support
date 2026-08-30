@@ -1,0 +1,285 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Silly Potato — Support</title>
+<meta name="description" content="Help, fixes and contact details for Silly Potato — Home-Run Edition on Steam.">
+<link rel="icon" href="logo.png">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Luckiest+Guy&family=Nunito:wght@400;600;800&display=swap">
+<style>
+:root{
+  --ink:#2B1B0E; --red:#FF5A3C; --yellow:#FFDD64; --green:#8CE07C; --sky:#7FD4FF;
+  --bg:#141A22; --card:#1D2632; --edge:#2C3746;
+  --fg:#E8EDF3; --muted:#9DAABB;
+  --display:"Luckiest Guy",system-ui,sans-serif;
+  --body:"Nunito",system-ui,-apple-system,Segoe UI,sans-serif;
+}
+@media (prefers-color-scheme:light){
+  :root{ --bg:#FBF7EF; --card:#FFFFFF; --edge:#E4DDD0; --fg:#241A10; --muted:#6B6153; }
+}
+*{box-sizing:border-box}
+body{
+  margin:0; background:var(--bg); color:var(--fg);
+  font-family:var(--body); font-size:17px; line-height:1.65;
+  -webkit-font-smoothing:antialiased;
+}
+.wrap{max-width:820px;margin:0 auto;padding:0 22px}
+a{color:var(--red)} a:hover{color:var(--yellow)}
+
+/* ---- hero ---- */
+header.hero{
+  background:linear-gradient(180deg,#2E7FC2 0%,#79BCE8 55%,#D6F0FA 100%);
+  padding:44px 0 0; text-align:center; position:relative; overflow:hidden;
+}
+.hero img.logo{width:min(340px,72vw);height:auto;display:block;margin:0 auto 6px}
+.hero .turf{height:34px;background:#79AE58;border-top:6px solid var(--ink)}
+.badge{
+  display:inline-block;font-family:var(--display);font-size:30px;letter-spacing:.5px;
+  color:#fff;background:var(--red);padding:6px 26px 3px;border:5px solid var(--ink);
+  border-radius:10px;transform:rotate(-1.5deg);margin:6px 0 26px;
+  text-shadow:2px 2px 0 var(--ink);
+}
+.tagline{color:var(--ink);font-weight:800;margin:0 0 22px;font-size:16px}
+
+/* ---- contact strip ---- */
+.actions{display:flex;flex-wrap:wrap;gap:12px;justify-content:center;margin:26px 0 6px}
+.btn{
+  display:inline-block;font-weight:800;text-decoration:none;padding:12px 20px;
+  border-radius:10px;border:3px solid var(--ink);background:var(--yellow);color:var(--ink);
+}
+.btn.alt{background:var(--card);color:var(--fg);border-color:var(--edge)}
+.btn:hover{filter:brightness(1.06);color:var(--ink)}
+.btn.alt:hover{color:var(--fg)}
+
+/* ---- sections ---- */
+section{margin:44px 0}
+h2{
+  font-family:var(--display);font-weight:400;font-size:29px;letter-spacing:.4px;
+  margin:0 0 4px;color:var(--fg)
+}
+h2 .rule{display:block;height:5px;width:64px;background:var(--red);border-radius:3px;margin-top:6px}
+.lede{color:var(--muted);margin:10px 0 20px}
+
+details{
+  background:var(--card);border:1px solid var(--edge);border-radius:12px;
+  padding:2px 18px;margin:10px 0;
+}
+details[open]{border-color:var(--red)}
+summary{
+  cursor:pointer;font-weight:800;padding:14px 0;list-style:none;
+  display:flex;align-items:center;gap:10px;
+}
+summary::-webkit-details-marker{display:none}
+summary::before{content:"+";color:var(--red);font-family:var(--display);font-size:22px;line-height:1}
+details[open] summary::before{content:"–"}
+details .body{padding:0 0 16px;color:var(--fg)}
+details .body p:first-child{margin-top:0}
+
+code,kbd{
+  font-family:ui-monospace,SFMono-Regular,Consolas,monospace;font-size:.88em;
+  background:rgba(127,212,255,.13);border:1px solid var(--edge);
+  padding:2px 6px;border-radius:5px;word-break:break-word;
+}
+kbd{background:var(--edge);border-bottom-width:3px}
+
+table{width:100%;border-collapse:collapse;margin:6px 0 0;font-size:15.5px}
+th,td{text-align:left;padding:10px 12px;border-bottom:1px solid var(--edge);vertical-align:top}
+th{color:var(--muted);font-size:13px;text-transform:uppercase;letter-spacing:.6px}
+.scroller{overflow-x:auto}
+
+.note{
+  border-left:5px solid var(--yellow);background:var(--card);
+  padding:14px 18px;border-radius:0 10px 10px 0;margin:18px 0;
+}
+.note strong{color:var(--yellow)}
+
+footer{
+  margin:60px 0 0;padding:26px 0 46px;border-top:1px solid var(--edge);
+  color:var(--muted);font-size:14.5px;text-align:center;
+}
+footer a{color:var(--muted);text-decoration:underline}
+</style>
+</head>
+<body>
+
+<header class="hero">
+  <img class="logo" src="logo.png" alt="Silly Potato">
+  <p class="tagline">Home-Run Edition · a bat, a potato, and the horizon</p>
+  <div class="badge">SUPPORT</div>
+  <div class="turf"></div>
+</header>
+
+<div class="wrap">
+
+  <div class="actions">
+    <a class="btn" href="mailto:tahgames.support@gmail.com?subject=Silly%20Potato%20support">Email support</a>
+    <a class="btn alt" href="https://github.com/jacksgaming7-cmd/silly-potato-support/issues/new">Report a bug</a>
+    <a class="btn alt" href="https://store.steampowered.com/app/5192490/">Steam store page</a>
+  </div>
+  <p class="lede" style="text-align:center">
+    Email usually gets a reply within a few days. Bug reports are welcome on GitHub — please say
+    what you were doing, and paste your log (see <em>Where do I find my logs?</em> below).
+  </p>
+
+  <section>
+    <h2>Common questions<span class="rule"></span></h2>
+
+    <details>
+      <summary>Where are my save files?</summary>
+      <div class="body">
+        <p>Windows: <code>%APPDATA%\Godot\app_userdata\Silly Potato\</code></p>
+        <table>
+          <tr><td><code>silly_potato_save.json</code></td><td>coins, upgrades, best distance, achievements, settings</td></tr>
+          <tr><td><code>silly_potato_save.bak</code></td><td>automatic backup, used if the main file is damaged</td></tr>
+          <tr><td><code>silly_potato_leaderboard.json</code></td><td>your local hall of fame</td></tr>
+        </table>
+        <p>All three are synced by Steam Cloud. To back up by hand, copy the whole folder.</p>
+      </div>
+    </details>
+
+    <details>
+      <summary>How do I turn Steam Cloud off?</summary>
+      <div class="body">
+        <p>In your Steam Library, right-click <strong>Silly Potato</strong> → <strong>Properties</strong> →
+        <strong>General</strong> → untick <em>Keep game saves in the Steam Cloud</em>.</p>
+        <p>Do this <em>before</em> deleting a save you don't want back — otherwise Steam will
+        helpfully restore it on the next launch.</p>
+      </div>
+    </details>
+
+    <details>
+      <summary>I want to start over from zero</summary>
+      <div class="body">
+        <p><strong>Settings → Reset Progress.</strong> That clears coins, every upgrade, your best
+        distance, run count, your top-five runs, and the game's own achievement record.</p>
+        <div class="note">
+          <strong>It cannot clear your Steam achievements.</strong> Steam does not let a game take
+          achievements back once they are on your account. Reset Progress only touches the local save.
+        </div>
+      </div>
+    </details>
+
+    <details>
+      <summary>My achievements aren't unlocking</summary>
+      <div class="body">
+        <p>Steam has to be running and signed in. If you played offline, the game records unlocks
+        locally and pushes them the next time it connects — start the game once with Steam online
+        and they should appear.</p>
+        <p>Silly Potato has 32 achievements. None of them are missable.</p>
+      </div>
+    </details>
+
+    <details>
+      <summary>The leaderboard shows the wrong name</summary>
+      <div class="body">
+        <p>When Steam is running, your <strong>Steam persona name</strong> is used and overrides the
+        name you typed in the game. Names are shortened to 14 characters so they fit the row.</p>
+        <p>Playing without Steam? The game falls back to a local board and uses the name from
+        <strong>EDIT NAME</strong> on the main menu.</p>
+      </div>
+    </details>
+
+    <details>
+      <summary>Flashing, screen shake and other comfort settings</summary>
+      <div class="body">
+        <p>All in <strong>Settings</strong>:</p>
+        <table>
+          <tr><td><strong>Reduce Flashing</strong></td><td>removes the white launch flash and the radial speed lines</td></tr>
+          <tr><td><strong>Screen Shake</strong></td><td>turns off camera shake entirely</td></tr>
+          <tr><td><strong>Master / Music / SFX</strong></td><td>three independent volume sliders, plus mute</td></tr>
+        </table>
+      </div>
+    </details>
+
+    <details>
+      <summary>The bat feels laggy, or the game stutters</summary>
+      <div class="body">
+        <p>Two settings are worth trying, in this order:</p>
+        <p><strong>1. Display Mode → Fullscreen.</strong> Borderless behaves like a window for mouse
+        input on Windows, and a high-polling-rate mouse can flood it. Exclusive fullscreen is the default
+        for exactly this reason.</p>
+        <p><strong>2. FPS Cap.</strong> Capping near your monitor's refresh rate gives each frame more
+        headroom and stops small hitches turning into dropped frames. V-Sync defaults to
+        <em>Mailbox</em>, which degrades more gracefully than plain V-Sync.</p>
+      </div>
+    </details>
+
+    <details>
+      <summary>First launch takes a long time</summary>
+      <div class="body">
+        <p>A slow <em>first</em> start is usually your antivirus scanning the executable, not the game.
+        Subsequent launches are much faster. If it happens every time, adding the game's install folder
+        to your antivirus exclusions normally fixes it.</p>
+      </div>
+    </details>
+
+    <details>
+      <summary>Where do I find my logs?</summary>
+      <div class="body">
+        <p><code>%APPDATA%\Godot\app_userdata\Silly Potato\logs\</code></p>
+        <p>Attach the newest file to your bug report — it makes almost every problem faster to find.</p>
+      </div>
+    </details>
+  </section>
+
+  <section>
+    <h2>Controls<span class="rule"></span></h2>
+    <p class="lede">Your pointer <em>is</em> the bat. There is no aiming reticle and no click-to-swing menu.</p>
+    <div class="scroller">
+      <table>
+        <tr><th>Action</th><th>Mouse &amp; keyboard</th><th>Controller (Xbox)</th></tr>
+        <tr><td>Move the bat</td><td>Move the mouse</td><td>Left stick</td></tr>
+        <tr><td>Swing / charge</td><td>Hold left mouse button</td><td>Hold <kbd>A</kbd> or a trigger</td></tr>
+        <tr><td>Start a run · confirm</td><td><kbd>Space</kbd> / <kbd>Enter</kbd></td><td><kbd>A</kbd></td></tr>
+        <tr><td>Back · pause</td><td><kbd>Esc</kbd></td><td><kbd>B</kbd> · <kbd>Start</kbd></td></tr>
+        <tr><td>Menus</td><td>Mouse</td><td>D-pad</td></tr>
+        <tr><td>Toggle fullscreen</td><td><kbd>F11</kbd></td><td>—</td></tr>
+      </table>
+    </div>
+    <div class="note">
+      <strong>Partial controller support.</strong> Everything above works on a pad, but the
+      <strong>EDIT NAME</strong> field does not open Steam's on-screen keyboard, so you need a keyboard
+      to change your leaderboard name. That single gap is why the store page says <em>Partial</em>
+      rather than <em>Full</em>.
+    </div>
+  </section>
+
+  <section>
+    <h2>System requirements<span class="rule"></span></h2>
+    <div class="scroller">
+      <table>
+        <tr><th></th><th>Minimum</th><th>Recommended</th></tr>
+        <tr><td><strong>OS</strong></td><td>Windows 10 64-bit</td><td>Windows 11 64-bit</td></tr>
+        <tr><td><strong>Processor</strong></td><td>x86-64 dual-core, 2.0 GHz</td><td>Modern quad-core, 3.0 GHz</td></tr>
+        <tr><td><strong>Memory</strong></td><td>4 GB RAM</td><td>8 GB RAM</td></tr>
+        <tr><td><strong>Graphics</strong></td><td>Direct3D 12 or Vulkan 1.0, 1 GB VRAM</td><td>Any dedicated GPU from 2016 or later</td></tr>
+        <tr><td><strong>Storage</strong></td><td>250 MB</td><td>250 MB</td></tr>
+        <tr><td><strong>Also</strong></td><td>Mouse or XInput controller · 1280×720 minimum · no internet needed to play</td><td>1920×1080 or higher</td></tr>
+      </table>
+    </div>
+  </section>
+
+  <section>
+    <h2>Refunds<span class="rule"></span></h2>
+    <p>Refunds are handled by Valve, not by us. Any purchase can be refunded within
+    <strong>14 days</strong> if you have played less than <strong>2 hours</strong>, through
+    <a href="https://help.steampowered.com/">Steam Support</a>. Runs last about thirty seconds, so
+    two hours is a genuinely fair look at the game.</p>
+    <p>If something is broken, though, please write first — we would rather fix it.</p>
+  </section>
+
+  <footer>
+    <p>Silly Potato — Home-Run Edition · TAH Games<br>
+    Support: <a href="mailto:tahgames.support@gmail.com">tahgames.support@gmail.com</a></p>
+    <p>Made with <a href="https://godotengine.org/">Godot Engine</a>. Steam integration via
+    <a href="https://github.com/GodotSteam/GodotSteam">GodotSteam</a> (MIT).
+    Fonts: Luckiest Guy (Apache-2.0) and Nunito (SIL OFL 1.1).<br>
+    Not affiliated with Valve. Steam and the Steam logo are trademarks of Valve Corporation.</p>
+  </footer>
+
+</div>
+</body>
+</html>
